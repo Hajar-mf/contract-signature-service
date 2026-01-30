@@ -1,0 +1,11 @@
+CONTRAT {{TYPE}}
+
+Entreprise : {{COMPANY_NAME}}
+Adresse : {{COMPANY_ADDRESS}}
+
+Employé : {{CANDIDATE_NAME}}
+Poste : {{POSITION}}
+Date de début : {{START_DATE}}
+Salaire : {{SALARY}}
+
+Signé par Capgemini
